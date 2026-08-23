@@ -23,4 +23,6 @@ Radix, EVM, and Sui before drifting harder into hardware.
 - **toolbox**: CAD · PCB design · firmware · control systems · frontend polish  
 - **signal**: 15+ hackathons: ETHOxford, ETHLisbon, ETHGlobal Brussels, Chainlink Convergence, HackMoney, Radix EBC, xStocks Cannes
 
+building [risk on radar](https://riskonradar.com/) rn
+
 [krlberg.dev](https://krlberg.dev)
