@@ -21,7 +21,7 @@ Radix, EVM, and Sui before drifting harder into hardware.
 
 - **hardware**: active suspension RC car · piezo accelerometer · Hormesis keyboard  
 - **toolbox**: CAD · PCB design · firmware · control systems · frontend polish  
-- **signal**: 15+ hackathons: ETHOxford, ETHLisbon, ETHGlobal Brussels, Chainlink Convergence, HackMoney, Radix EBC, xStocks Cannes
+- **hackathons**: ETHOxford, ETHLisbon, ETHGlobal Brussels, Chainlink Convergence, HackMoney, Radix EBC, xStocks Cannes
 
 building [risk on radar](https://riskonradar.com/) rn
 
