@@ -13,8 +13,6 @@ krlberg@github.com ~/profile % claude
   ⎿ wrote profile README:
 ```
 
-**karl ryberg**
-
 mechatronics student focused on robotics, AI, and physical systems.
 ex-blockchain dev; built DeFi UX, lending and leverage products across
 Radix, EVM, and Sui before drifting harder into hardware.
