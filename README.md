@@ -3,7 +3,7 @@ krlberg@github.com ~/profile % claude
 
 > hey claude make this look good pls make no mistakes
 
-● Read(github.com/Kirillr-Sibirski)
+● Read(github.com/krlberg)
   ⎿ loaded GitHub profile, pinned work, public repo signal
 
 ● Read(krlberg.dev)
@@ -15,10 +15,10 @@ krlberg@github.com ~/profile % claude
 
 mechatronics student focused on robotics, AI, and physical systems.
 ex-blockchain dev; built DeFi UX, lending and leverage products across
-Radix, EVM, and Sui before drifting harder into hardware.
+Radix, EVM, and Sui before going into hardware.
 
-- **hardware**: active suspension RC car · piezo accelerometer · Hormesis keyboard  
-- **toolbox**: CAD · PCB design · firmware · control systems · frontend polish  
+- **hardware**: active suspension RC car, piezo accelerometer, Hormesis keyboard  
+- **toolbox**: CAD, PCB design, firmware, control systems, frontend polish  
 - **hackathons**: ETHOxford, ETHLisbon, ETHGlobal Brussels, Chainlink Convergence, HackMoney, Radix EBC, xStocks Cannes
 
 building [risk on radar](https://riskonradar.com/) rn
